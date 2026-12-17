@@ -1,0 +1,6 @@
+{
+  "name": "FinTask UzBot",
+  "description": "Shaxsiy moliya, vazifalar va avtomatlashtirilgan eslatmalar Telegram boti hamda jonli web boshqaruv paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
